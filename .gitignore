@@ -1,0 +1,23 @@
+# dependencies and builds
+node_modules/
+dist/
+.vercel/
+
+# secrets
+.env
+.env.*
+
+# local tooling and test output
+data/source-fingerprints.json
+__pycache__/
+*.pyc
+*.log
+test/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
